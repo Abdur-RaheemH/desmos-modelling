@@ -9,8 +9,8 @@ A collection of multivariable calculus, parametric geometry, and physics simulat
 * **Live Interactive Graph:** [Launch in Desmos](https://www.desmos.com/3d/ap1p3dcxqv)
 * **Overview:** Generates the gradient vector for any point on a given 2D surface in 3D Euclidean space.
 
-![Simulation Preview](./[Gradient of a scalar field.png](https://github.com/Abdur-RaheemH/desmos-modelling/blob/main/Gradient%20of%20a%20scalar%20field.png))
-![Simulation Preview]./Gradient of a scalar field2.png
+![Simulation Preview](./Gradient%20of%20a%20scalar%20field.png)
+![Simulation Preview]./Gradient%20of%20a%20scalar%20field2.png
 
 ---
 
